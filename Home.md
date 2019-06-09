@@ -1,4 +1,4 @@
-## Getting Starte
+## Getting Started
 
 - [Adding functions to zscilib](https://github.com/zscilib/zscilib/blob/master/doc/adding_funcs.md)
 
